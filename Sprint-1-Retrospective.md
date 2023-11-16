@@ -1,9 +1,9 @@
-What went well in Sprint 2?
+What went well in Sprint 1?
  - G
  - I
 
 ***
-What went wrong in Sprint 2?
+What went wrong in Sprint 1?
  - E
  - E
 
