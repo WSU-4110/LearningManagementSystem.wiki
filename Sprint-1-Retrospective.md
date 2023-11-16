@@ -1,13 +1,13 @@
-What went well in Sprint 1?
- - 
- - g
+What went well in Sprint 2?
+ - G
+ - I
 
 ***
-What went wrong in Sprint 1?
- - 
- - 
+What went wrong in Sprint 2?
+ - E
+ - E
 
 ***
 What can be improved?
- - 
- - 
+ - F
+ - I
