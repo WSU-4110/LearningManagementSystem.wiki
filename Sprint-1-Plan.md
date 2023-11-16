@@ -1,1 +1,1 @@
-Sprint 1 Plan
+In our first sprint, we have decided that our first priority is to get some basic pages and components like login, registration, dashboard, and navigation bar working. 
