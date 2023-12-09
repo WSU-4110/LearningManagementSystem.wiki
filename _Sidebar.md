@@ -12,4 +12,19 @@
 * [Sprint 3](https://github.com/WSU-4110/LearningManagementSystem/wiki/Sprint-3-Retrospective)
 
 ## Meeting Minutes
-9/28/23- 1 hour
+Normally Met on Tuesday's and Thursday's before/after lab/class in person
+9/8/23- 60 minutes
+9/14/23- 45 minutes
+9/21/23- 30 minutes
+9/28/23- 60 minutes
+10/5/23- 45 minutes
+10/10/23- 30 minutes
+10/17/23- 20 minutes
+10/26/23- 60 minutes
+11/2/23- 60 minutes
+11/14/23- 60 minutes
+11/23/23- 15 minutes
+11/28/23- 60 minutes
+12/4/23- 120 minutes
+12/5/23- 60 minutes
+
