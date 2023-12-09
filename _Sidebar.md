@@ -30,5 +30,14 @@ Normally Met on Tuesday's and Thursday's before/after lab/class  <br>
 12/4/23- 120 minutes <br>
 12/5/23- 60 minutes <br>
 ## Meeting Minutes on videocall
+9/20/23- 60 minutes <br>
+10/9/23- 30minutes <br>
+10/23/23- 45 minutes <br>
+11/13/23- 60 minutes <br>
+11/27/23- 30 minutes <br>
+12/1/23- 20 minutes <br>
+12/3/23- 60 minutes <br>
+
+
 
 
