@@ -13,9 +13,9 @@
 
 ## Meeting Minutes
 Normally Met on Tuesday's and Thursday's before/after lab/class in person
-9/8/23- 60 minutes
-9/14/23- 45 minutes
-9/21/23- 30 minutes
+9/8/23- 60 minutes <br>
+9/14/23- 45 minutes <br>
+9/21/23- 30 minutes  <br>
 9/28/23- 60 minutes
 10/5/23- 45 minutes
 10/10/23- 30 minutes
